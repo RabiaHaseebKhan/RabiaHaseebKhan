@@ -2,7 +2,9 @@
 
 # Hi, I'm Rabia Haseeb Khan 👋
 
-**Aspiring Android Developer** · I enjoy building clean, user-friendly mobile apps.
+**Multidisciplinary Tech Professional** · UI/UX design · Frontend · Databases · Documentation
+
+[🌐 Portfolio](https://rabiahaseebkhan.github.io) · [💼 LinkedIn](https://www.linkedin.com/in/rabia-haseeb-khan-6037692a4/) · [✉️ Email](mailto:rabiahaseebk@gmail.com)
 
 </div>
 
@@ -10,9 +12,9 @@
 
 ### 🚀 About Me
 
-- 📱 Learning **Android development** with Java and XML
-- 🎨 Interested in **UI/UX** and Material Design
-- 🌱 Always learning and building new projects
+- 🎓 BS Computer Science at **Iqra University**, Karachi (expected 2027)
+- 🎨 Working across **UI/UX design, frontend development, databases and technical documentation**
+- 🔭 Exploring **AI, Human-Computer Interaction, Robotics and VR**
 
 ### 🛠️ Skills & Tools
 
